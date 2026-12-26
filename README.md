@@ -1,4 +1,4 @@
-# updateUpgrade-familyDebian
+# Update and Upgrade - Debian Family
 
 Update and upgrade script for Debian-based systems. Runs apt and Flatpak updates in one go and reports whether a reboot is needed because of the kernel, CPU microcode or services.
 
